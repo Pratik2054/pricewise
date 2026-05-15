@@ -1,0 +1,26 @@
+{
+  "name": "PriceWise — Compare Prices",
+  "short_name": "PriceWise",
+  "description": "Compare prices on flights, hotels, buses, trains & products",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    { "name": "Flights",  "url": "/flights",  "description": "Compare flights"  },
+    { "name": "Hotels",   "url": "/hotels",   "description": "Compare hotels"   },
+    { "name": "Trains",   "url": "/trains",   "description": "Compare trains"   },
+    { "name": "Buses",    "url": "/buses",    "description": "Compare buses"    },
+    { "name": "Cabs",     "url": "/cabs",     "description": "Compare cabs"     }
+  ],
+  "categories": ["travel", "shopping", "utilities"]
+}
